@@ -1,5 +1,3 @@
 Welcome to the BioHackAcademy.github.io wiki!
 
-Hello from Japan
-
-# It's working? Yes!
+[Mid-term Presentations & Feedback](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Presentations-and-Feedback)
