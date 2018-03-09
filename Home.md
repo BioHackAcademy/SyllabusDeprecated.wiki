@@ -5,6 +5,6 @@ Welcome to the BioHackAcademy.github.io wiki!
 * Mid-term [Hiroki Kaimoto - _Can worm make music?_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Hiroki-Kaimoto)
 * Mid-term [Kazuhide Hane - _Ants vs slime mold_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Kazuhide-Hane)
 * Mid-term [Yohei Inokuchi - _Visualization of my biological clock_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Yohei-Inokuchi)
-* Mid-term Johan R - _Grow your lab and eat it_
+* Mid-term [Johan R - _Grow your lab and eat it_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Johan-R)
 * Mid-term Keisuke Yamada - _DIY Synbio_
 * Mid-term Youngah seong - _Are you in love at the cellular level?_
