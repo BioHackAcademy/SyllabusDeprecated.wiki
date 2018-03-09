@@ -8,3 +8,5 @@ Welcome to the BioHackAcademy.github.io wiki!
 * Mid-term [Johan R - _Grow your lab and eat it_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Johan-R)
 * Mid-term [Keisuke Yamada - _DIY Synbio_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Keisuke-Yamada)
 * Mid-term [Youngah seong - _Are you in love at the cellular level?_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Youngah-seong)
+* Mid-term [Bart Peeters - I Have Too Many Ideas](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Bart-Peeters)
+* Mid-term [Jan Kohler - Wearable Plants](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Jan-Kohler)
