@@ -1,7 +1,9 @@
 Welcome to the BioHackAcademy.github.io wiki!
 
 ### BHA5 Mid-term Presentation Feedback
-* Mid-term _Jun Nishimura_ **What is beautiful and what is dirty?**
+* Mid-term _Jun Nishimura_ 
+What is beautiful and what is dirty?
+
 * Mid-term _Hiroki Kaimoto_ **Can worm make music?**
 * Mid-term _Kazuhide Hane_ **Ants vs slime mold**
 * Mid-term _Yohei Inokuchi_ **Visualization of my biological clock**
