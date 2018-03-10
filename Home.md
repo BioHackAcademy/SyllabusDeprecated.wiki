@@ -7,7 +7,7 @@ Welcome to the BioHackAcademy.github.io wiki!
 * Mid-term [Yohei Inokuchi - _Visualization of my biological clock_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Yohei-Inokuchi)
 * Mid-term [Johan R - _Grow your lab and eat it_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Johan-R)
 * Mid-term [Keisuke Yamada - _DIY Synbio_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Keisuke-Yamada)
-* Mid-term [Youngah seong - _Are you in love at the cellular level?_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Youngah-seong)
+* Mid-term [Youngah Seong - _Are you in love at the cellular level?_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Youngah-seong)
 * Mid-term [Bart Peeters - _I Have Too Many Ideas_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Bart-Peeters)
 * Mid-term [Jan Kohler - _Wearable Plants_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Jan-Kohler)
 * Mid-term [Anna Pelgrim - _Architecture of Cure_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Anna-Pelgrim)
