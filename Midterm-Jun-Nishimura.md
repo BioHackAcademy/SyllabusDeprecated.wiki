@@ -2,7 +2,8 @@
 
 I want to make a visually beatiful art work by using my genital bacteria or sperm which are treated, in general,  as dirty thing
 
-Mid-term Video: [https://vimeo.com/258568797](https://vimeo.com/258568797)
+Mid-term(plan A) Video: [vimeo link](https://vimeo.com/258767241)
+Mid-term(plan B) Video: [vimeo link](https://vimeo.com/259296278)
 
 ##### Feedback
 
