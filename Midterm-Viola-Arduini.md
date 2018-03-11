@@ -1,2 +1,2 @@
 feedback
-<br> There's a method to use epigenetics to store information. Biopolymer storage is cool! but you need to make sure there's no DNAse or enzymes can digest or harm(alter) your information. [An Epigenetics-Inspired DNA-Based Data Storage System](http://onlinelibrary.wiley.com/doi/10.1002/anie.201605531/full)
+<br> There's a method to use epigenetics to store information. Biopolymer storage is cool! but you need to make sure there's no DNAse or enzymes can digest or harm(alter) your information. [An Epigenetics-Inspired DNA-Based Data Storage System](http://onlinelibrary.wiley.com/doi/10.1002/anie.201605531/full) - Kosuke from BioClub
