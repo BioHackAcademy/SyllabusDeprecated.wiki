@@ -6,4 +6,4 @@ at 31:05 in the [Midterm presentations Video 1](https://vimeo.com/258703232#t=18
 
 feedback
 
-maybe this might help quantify biodiversity among kombuchas and could be linked to fiber qualities for each
+johan: maybe this might help quantify biodiversity among kombuchas and could be linked to fiber qualities for each
