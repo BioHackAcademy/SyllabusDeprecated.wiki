@@ -6,5 +6,5 @@ I want to make analog music sheet for musical box using holes of worm-eaten.
 
 ##### Feedback
 
-_Georg:_
-> Test comment
+
+> _Georg:_ Test comment
