@@ -8,9 +8,4 @@ Mid-term(plan B) Video: [vimeo link](https://vimeo.com/259296278)
 ##### Feedback
 
 > _Georg_: Jun's idea is to work with sperm as a biological material. Possible approaches could be to prolong the potential life of sperm outside the body, which raises questions about the _incubator_, and creates an interestig dilemma with the incubator as an _artificial womb_. Sperm cells are also special, as they only carry a haploid (or a single) set of chromosome. All other body cells have a diploid set, one set from your father, one from your mother. The sperm cells also underwent meiosis, which breaks and recombines the parent's cell. Another way of looking onto it: sperm cells are the only cells that are really unique to you! <br />
-The second approach of out-growing the body micro-biome is a recurring theme amongst artist/designers working with biology. One interested development - which came from last Saturday's discussion - is to make an _inverted copy_ of the micro-biome:
-- Wear an absorbent, nutrian-primed, overall-type suit (including hoody) for XXX hours
-- Reverse the suit, prop up to retain body shape
-- Add more nutrients
-- Incubate
-- result: microbial geminoid... maybe microboid... my microboid -> mycroboid?
+The second approach of out-growing the body micro-biome is a recurring theme amongst artist/designers working with biology. One interested development - which came from last Saturday's discussion - is to make an _inverted copy_ of the micro-biome: 1. Wear an absorbent, nutrian-primed, overall-type suit (including hoody) for XXX hours. 2. Reverse the suit, prop up to retain body shape 3.Add more nutrients 4. Incubate 5. Result: microbial geminoid... maybe microboid... my microboid -> **mycroboid**?
