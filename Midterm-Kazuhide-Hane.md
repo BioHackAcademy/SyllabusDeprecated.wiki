@@ -10,4 +10,4 @@ I want to compare how slime mold and ants will solve the same maze.
 A more recent example is Claude Shannon's Theseus ([video](https://www.youtube.com/watch?v=vPKkXibQXGA)), an early example of Machine Learning and Artificial Intelligence. <br /><br />
 Working with two biological systems can also create interesting designs for the experimental setup. Like the two sides of a coin, a common nutrition medium could serve both slime-mould and ants. Or both eco-systems could be linked/over-layed with a semi-transparent mirror.
 
-> _Keisuke__: I'm interested in how Kazuhide measure their intelligence.
+> _Keisuke_: I'm interested in how Kazuhide measure their intelligence.
