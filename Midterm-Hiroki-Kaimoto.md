@@ -11,3 +11,5 @@ I want to make analog music sheet for musical box using holes of worm-eaten.
 If you have bugs and digital data, the connection to a [computer bug](https://thenextweb.com/shareables/2013/09/18/the-very-first-computer-bug/) becomes obvious.<br />
 
 >_johan:_ as a physical presence it could be interesting to experiment with tape loops, during and after the insects are eating the paper, it becomes a paper forest, a music jungle
+
+>_Keisuke:_ If the bugs could learn how to eat paper so as to make score sheets, they become composers?
