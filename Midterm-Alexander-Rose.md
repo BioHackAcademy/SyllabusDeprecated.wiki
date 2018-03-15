@@ -6,7 +6,7 @@ at 51:07 in the [Midterm presentations Video 1](https://vimeo.com/258703232#t=30
 
 Roland:
 
-We could try the primer pair P73/P47 (18S), from (Berard et al., 2005)[tps://hal.archives-ouvertes.fr/hal-00886266/document]
+We could try the primer pair P73/P47 (18S), from [Berard et al., 2005](https://hal.archives-ouvertes.fr/hal-00886266/document)
 
 P73/P47
 
