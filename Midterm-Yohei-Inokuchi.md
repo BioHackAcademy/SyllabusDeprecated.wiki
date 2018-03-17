@@ -10,7 +10,7 @@ I want to get bacteria in each part of my body, and visualize.
 The round physical shape of petri-dishes could also suggest possible directions of working with bacteria and time.
 
 
-Male: I think you have a very interesting starting point. Time-Stress became one of the main issues in our society. I could imagen that sweat could help you to measure the 'stressed bacteria'
+>_Malu_: I think you have a very interesting starting point. Time-Stress became one of the main issues in our society. I could imagen that sweat could help you to measure the 'stressed bacteria'
 Usually people sweat more when they are in stressful situations. To measure a stress-level and the behaviour of bacteria to it, maybe you could try to measure the stress level with a ph test. 
 (If I remember well, we have to different sweat glands, apocrine and eccrine. mostly when we have a 'stress-sweat' the apocrine start working. They might have another ph level then the eccrine)
 
