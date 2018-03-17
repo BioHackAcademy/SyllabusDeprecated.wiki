@@ -16,3 +16,5 @@ P47, reverse:
 
 TCT CAG GCT CCC TCT CCG GA
 
+> _Georg_: Alexander is interested in the Bio-Albedo effect, where snow-algae absorb light energy and contribute to the melting of glaciers. I am not so sure about using this algae as information storage, as receding glaciers also would mean loss of information. <br />
+The algae change from green to red at high UV, trying to change their color to white might be good for the glacier, but less so for the algae.
