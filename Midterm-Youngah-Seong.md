@@ -16,4 +16,5 @@ Youngah's challenge is how to create a comparable - and presentable - form of di
 
 >_Laura_: I like your idea Youngha! I think that you are somehow talking about an intrinsic interespecies love too! One of the first impression on your project was the affinity between your slime molds and your eyes and mouth. What about that expanded notion of interespecies love as concept in your work? please take a look on Maja Smrekar works, I think she is a good example on interespecies research.
 
+> _Roland_: The Makgeolli made me think of this project by Jiwon Woo, about Son-Mat, Korean for Mother's Hand taste. [Link](https://www.woojiwon.com/mht-bad).
 
