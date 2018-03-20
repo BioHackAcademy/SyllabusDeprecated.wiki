@@ -1,6 +1,7 @@
 Welcome to the BioHackAcademy.github.io wiki!
 
 ### BHA5 Mid-term Presentation Feedback
+* Lecture [Andrea Polli](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Lecture-Andrea-Polli-(New-Mexico))
 * Mid-term [Jun Nishimura - _What is beautiful and what is dirty?_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Jun-Nishimura)
 * Mid-term [Hiroki Kaimoto - _Can bugs make music?_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Hiroki-Kaimoto)
 * Mid-term [Kazuhide Hane - _Ants vs slime mold_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Kazuhide-Hane)
