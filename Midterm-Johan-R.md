@@ -17,3 +17,5 @@ Maybe that could also be an interesting approach. Instead of 'eating the whole l
 
 > _Laura_: Super interesting concepts developing in this chat. I do hardly recommend you Johan to join the Kombucha Genomics project, a joint project by Counter Culture Labs and BioCurious. Although this project aims to describe kombucha at a biomolecular level, there are diverse interests in the group. That is the case of Kombucha Genomics in Argentina, where the main interest is  brewing different types of scobys in order to get diverse types of leathers (personally I'm interested in the whole project, from genetics up to leather and fermented foods in general). 
 I'm part of the project and though it started several months ago, there are people joining us constantly. On sat 24th march 10amPST / 1pmEST / 18:00GMT, there will probably be a Q&A session, depending on how many people want to join the session. Let me know if you could join at those hours (I think that is 3am sunday for you!)
+Johan
+> _Laura_: by the way I do mentin that I found super interesting yesterday's talk on BioCultura by Andrea Polli. It has lots of aspects related with your project and inspiring for it!
