@@ -1,5 +1,7 @@
 Welcome to the BioHackAcademy.github.io wiki!
 
+### BHA6 Local Participants at Waag in Amsterdam Feedback
+
 ### BHA5 Mid-term Presentation Feedback
 * Lecture [Andrea Polli](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Lecture-Andrea-Polli-(New-Mexico))
 * Mid-term [Jun Nishimura - _What is beautiful and what is dirty?_](https://github.com/BioHackAcademy/BioHackAcademy.github.io/wiki/Midterm-Jun-Nishimura)
